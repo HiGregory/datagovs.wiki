@@ -9,8 +9,8 @@ The following individuals and groups contributed to "DataGovs" initiative.
 
 ## Individuals
 
-*Lucas Hernandez, Director of Civic Engagement at Microsoft
-*Jose Lopez, Division Director of Enterprise Solutions at Miami-Dade County
-*Raimundo Rodulfo, Director of Information Technology Dept. at City of Coral Gables
-*Michael Sarasti, Director of Innovation and Technology Dept. at City of Miami
-*Gregory Johnson
+* **Lucas Hernandez,** Director of Civic Engagement at Microsoft
+* **Jose Lopez,** Division Director of Enterprise Solutions at Miami-Dade County
+* **Raimundo Rodulfo**, Director of Information Technology Dept. at City of Coral Gables
+* **Michael Sarasti**, Director of Innovation and Technology Dept. at City of Miami
+* **Gregory Johnson**
