@@ -9,3 +9,7 @@ The government often work in silos and this is especially apparent in the work h
 ## Our Approach
 
 Get City and County government employees at the table in one place to discuss opportunities and problems solved with the lens on data governance around topics such as smart cities, AI and more rapidly changing technologies. Discuss solutions and present learnings in a positive supportive environment.
+
+## Projects
+
+[* Pilot Project](https://github.com/HiGregory/datagov/projects/1)
