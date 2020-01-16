@@ -1,14 +1,15 @@
 ## Who are we
 
-DataGovs is a Collaborative Network for City and County employees starting in South Florida. Our goal is to share best practices for data governance, data sharing and accelerate initiatives locally to best serve residents and drive better government.
+DataGovs is the Smart Region Data Collaborative initiative to improve municipal services and government efficiencies; foster intergovernmental collaboration, innovation, and strategic partnerships; and, advance smart cities' collaboration in the Miami-Dade County region and South Florid region in general.
 
-## What is the problem
 
-The government often work in silos and this is especially apparent in the work happening across different municipal groups at the City and County level. This prevents data sharing and interoperability efforts.
+## What is the challenge?
+
+Locally the government often struggles with collaboration effort at the County level across different municipal. Problems include data integration, municipal data interoperability, data formatting and standardization, jurisdictional silos and limitations, privacy and security. 
 
 ## Our Approach
 
-Get City and County government employees at the table in one place to discuss opportunities and problems solved with the lens on data governance around topics such as smart cities, AI and more rapidly changing technologies. Discuss solutions and present learnings in a positive supportive environment.
+We believe at the County level encouraging teamwork, partnership and collaborative efforts with Microsoft in the room will elevate data governance. We can share best practices, data-sharing frameworks, innovation strategies leveraging exponential technologies.
 
 ## Projects
 
